@@ -1,7 +1,7 @@
 #!/bin/bash
 # Start OpenKore to connect to Laniakea Server
 
-OPENKORE_PATH="/Users/rongmauhong/Documents/Repo/openkore-for-test"
+OPENKORE_PATH="/Users/rongmauhong/Documents/Repo/tools/openkore-for-test"
 RATHENA_PATH="/Users/rongmauhong/Documents/Repo/laniakea-server"
 
 echo "=== OpenKore Launcher for Laniakea Server ==="
